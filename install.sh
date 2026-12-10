@@ -260,6 +260,7 @@ install_deps() {
 	log "${BLUE}Installing system dependencies ...${ENDCOLOR}"
 	install_cmd git
 	install_cmd curl
+	install_cmd gitleaks
 	install_cmd gpg gnupg
 	install_cmd psql postgresql-18
 	install_cmd virtualenv python3-virtualenv
